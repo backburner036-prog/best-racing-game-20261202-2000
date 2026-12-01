@@ -1,0 +1,9 @@
+# dev-only, never committed
+best-racing-game-20261202-2000-kit/
+requirements.json
+out/
+*.tar.gz
+*.log
+shots.mjs
+playtest.mjs
+aiobs.mjs
